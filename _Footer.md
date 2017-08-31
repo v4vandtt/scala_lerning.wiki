@@ -1,1 +1,1 @@
-by github.com/v4vandtt
+by https://github.com/v4vandtt
