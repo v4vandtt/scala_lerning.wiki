@@ -22,9 +22,8 @@ are possible conversion functions from x.type to ?{def toInt: ?}
 ```
 
 다시 돌아와서 우리가 해보고자 했던 암시적 변환을 해보자.
-```scala
-
 "123" 문자열이 int 로 자동변환되어 max 함수 결과를 리턴해주고 있다.
+```scala
 scala> math.max("123",111)
 res4: Int = 123
 ```
