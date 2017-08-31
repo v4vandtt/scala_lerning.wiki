@@ -9,9 +9,19 @@
 컴파일 시점에 유효성을 검증하게 된다
 
 # 타입 (Type)
+정적 타입이지만 타입추론을 제공하기 때문에 모두 입력하지 않아도 된다.
+기본 적인 예로 아래 a 는 123이 int 타입임을 추론하였다.
+```
+scala> val a = 123
+a: Int = 123
+```
+스칼라에서는 아래 3가지 특별한 타입을 제공.
+- Any : 말 그대로 모든 타입
+- Nothing : 모든 타입의 가장 최하위 타입
+- Option : Some, None 을 리턴합니다. 이는 NullPointerException 오류를 줄이게 된다.
 
-
-# 타입 추론 (Type inference))
+# 타입 추론 (Type inference)
+스칼라에서 타입 추론은 모두 지역적이다.
 
 
 # 제네릭 클래스 (Generic Class)
