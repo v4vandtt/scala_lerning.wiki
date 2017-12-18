@@ -8,6 +8,16 @@
 즉, 인터페이스가 여러 타입을 확장할 수 있도록 한다.
 컴파일 시점에 유효성을 검증하게 된다
 
+아래 예제를 보자
+```
+sealed trait List[+A]
+case object Nil extends List[Nothing]
+cass class Cons[+A](head: A, tail: List[A]) extends List[A]
+```
+List다음에 [+A]를 두고 Cons 클래스 케이스에서 [+A] 를 매개변수를 두고 Cons 자료 생성자 안에서 그 A 매개변수를 사용함으로써
+목록에 담긴 요소들의 형식에 대해 다형성이 적용되는  List 자료 형식이 만들어진다.
+이러면 동일한 정의로 Int, String, Double 등 요소들의 목록(List[자료형])을 사용할 수 있게된다.
+
 # 타입 (Type)
 스칼라의 타입시스템은 강력하다.
 정적 타입이지만 타입추론을 제공하기 때문에 모두 입력하지 않아도 된다.
