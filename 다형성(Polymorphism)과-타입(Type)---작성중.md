@@ -9,7 +9,7 @@
 컴파일 시점에 유효성을 검증하게 된다
 
 아래 예제를 보자
-```
+```scala
 sealed trait List[+A]
 case object Nil extends List[Nothing]
 cass class Cons[+A](head: A, tail: List[A]) extends List[A]
