@@ -17,6 +17,7 @@ cass class Cons[+A](head: A, tail: List[A]) extends List[A]
 List다음에 [+A]를 두고 Cons 클래스 케이스에서 [+A] 를 매개변수를 두고 Cons 자료 생성자 안에서 그 A 매개변수를 사용함으로써
 목록에 담긴 요소들의 형식에 대해 다형성이 적용되는  List 자료 형식이 만들어진다.
 이러면 동일한 정의로 Int, String, Double 등 요소들의 목록(List[자료형])을 사용할 수 있게된다.
+(+ 내용은 공변으로 아래에서 설명한다.)
 
 # 타입 (Type)
 스칼라의 타입시스템은 강력하다.
