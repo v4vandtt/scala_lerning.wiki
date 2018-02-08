@@ -62,3 +62,8 @@ object Dollar {
 	}
 }
 ```
+
+두개의  implicit 를 파라미터로 전달하려면 다음과 같이 하면 된다.
+```scala
+def printAmount(amount :Double)(implicit currency :Currency, currency_detail: CurrencyDetail) = ???
+```
