@@ -43,8 +43,8 @@ scala> math.max("123",111)
  ```
 
 
-argument 에서  implicit
-```
+# argument 에서  implicit
+```scala
 case class Currency(symbol :String)
 
 object TypeParameters {
