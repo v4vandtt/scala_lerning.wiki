@@ -67,3 +67,20 @@ object Dollar {
 ```scala
 def printAmount(amount :Double)(implicit currency :Currency, currency_detail: CurrencyDetail) = ???
 ```
+
+다음을 보면 좀더 이해가 쉽다
+```scala
+scala> def p(implicit i:Int) = print(i)
+p: (implicit i: Int)Unit
+// defining a val/var/def as implicit 
+// means that it will be considered during implicit resolution
+scala> implicit val v=2
+v: Int = 2
+// scope is searched for a implicit value to sue
+// v is found as marked implicit
+scala> p               
+2
+// explicit declarations always overrides implicit values
+scala> p(1)
+1
+```
