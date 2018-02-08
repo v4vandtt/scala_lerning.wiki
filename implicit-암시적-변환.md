@@ -1,3 +1,4 @@
+# def 에서 implicit
 아래 묵시적 함수를 등록한다.
 ```scala
 scala> implicit def string2IntFunc(x: String) = x.toInt
@@ -40,7 +41,7 @@ scala> math.max("123",111)
  cannot be applied to (String, Int)
        math.max("123",111)
             ^
- ```
+```
 
 
 # argument 에서  implicit
