@@ -41,3 +41,23 @@ scala> math.max("123",111)
        math.max("123",111)
             ^
  ```
+
+
+argument 에서  implicit
+```
+case class Currency(symbol :String)
+
+object TypeParameters {
+	def printAmount(amount :Double)(implicit currency :Currency) = {
+		println(currency.symbol + amount)
+	}
+}
+
+object Dollar {
+	implicit val dollarCurrency = Currency("$")
+
+	def printDollar(value :Dollar) = {
+		TypeParameters.printAmount(value)
+	}
+}
+```
