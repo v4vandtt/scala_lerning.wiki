@@ -7,7 +7,11 @@ Case Class
 2) 간결한 초기화 구문 ( Node(1, Leaf(2), None)
 3) 암시적으로 정의된 동등한 비교가 있다.
 
-
-
+case class 가 Product 인스턴스라 다음과 같은 메소드를 상속받는다.
+```scala
+def productElement(n: Int): Any
+def productArity: Int
+def productIterator: Iterator[Any]
+```
 
 
