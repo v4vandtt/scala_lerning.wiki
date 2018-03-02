@@ -74,7 +74,11 @@ scala> harry match {
      | }
 30
 
+scala> case class Person(first :String,last:String,age:Int)
+defined class Person
 
+scala> object Fred extends Person("Fred","Jones",22)
+defined object Fred
 ```
 
 참고
